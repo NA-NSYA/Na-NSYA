@@ -82,14 +82,13 @@ body {
 /* =========================
    キャラクター画像
 ========================= */
-
-/* 猫・フジミィー・まもりねこ */
 .neko-image,
 .hujimi--image,
 .mamorineko-image {
     display: block;
-    width: 180px;
-    max-width: 80%;
+    width: 25%;
+    max-width: 200px;
+    min-width: 100px;
     height: auto;
     object-fit: contain;
     margin: 20px auto 30px;
@@ -145,8 +144,9 @@ body {
 /* SkyPhone画像 */
 .skyphone-image {
     display: block;
-    width: 220px;
-    max-width: 90%;
+    width: 35%;
+    max-width: 300px;
+    min-width: 150px;
     height: auto;
     object-fit: contain;
     margin: 20px auto;
@@ -169,6 +169,7 @@ body {
 ========================= */
 @media screen and (max-width: 600px) {
 
+    /* ヘッダー */
     .header {
         padding: 25px 15px;
     }
@@ -177,29 +178,57 @@ body {
         font-size: 23px;
     }
 
+    .header p {
+        font-size: 16px;
+    }
+
+    /* メインコンテンツ */
     .container {
         width: 94%;
         margin: 20px auto;
     }
 
+    /* 注意事項 */
     .notice-section {
         padding: 20px 18px;
+        margin-bottom: 20px;
     }
 
     .notice-section h2 {
         font-size: 18px;
     }
 
+    .notice-section li {
+        font-size: 14px;
+    }
+
+    .notice-section p {
+        font-size: 14px;
+    }
+
     /* キャラクター画像 */
     .neko-image,
     .hujimi--image,
     .mamorineko-image {
-        width: 140px;
+        width: 45%;
+        max-width: 220px;
+        min-width: 0;
+        margin: 15px auto 25px;
     }
 
     /* SkyPhone画像 */
     .skyphone-image {
-        width: 180px;
+        width: 65%;
+        max-width: 300px;
+        min-width: 0;
+        margin: 15px auto;
+    }
+
+    /* フッター */
+    .footer {
+        padding: 15px;
+        font-size: 13px;
     }
 }
+
 

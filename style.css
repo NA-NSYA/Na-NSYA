@@ -157,18 +157,29 @@ body {
    フッター
 ========================= */
 .footer {
-    text-align: center;
+    display: block;
+    width: 100%;
     padding: 20px;
     background-color: #dce8df;
     color: #526557;
     font-size: 14px;
+    text-align: center;
+}
+
+/* フッターのタイトル */
+.footer p {
+    margin: 0;
 }
 
 /* 作成者名 */
-.author {
+.footer .author {
+    display: block;
+    visibility: visible;
+    opacity: 1;
     margin: 5px 0 0;
+    padding: 0;
     font-size: 12px;
-    color: #718075;
+    color: #526557;
     text-align: right;
 }
 
@@ -235,10 +246,11 @@ body {
         font-size: 13px;
     }
 
-    .author {
+    .footer .author {
         font-size: 11px;
     }
 }
+
 
 
 

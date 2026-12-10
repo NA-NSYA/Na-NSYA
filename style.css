@@ -150,11 +150,19 @@ body {
         font-size: 23px;
     }
 
-   /* SkyPhoneの画像 */
+/* SkyPhoneの画像を中央配置 */
+.phone-number {
+    text-align: center;
+}
+
+/* 画像サイズと配置 */
 .skyphone-image {
     display: block;
     width: 100%;
-    max-width: 400px;
+    max-width: 350px;
+    height: auto;
+    margin: 15px auto;
+}
     height: auto;
     margin: 20px auto;
     border-radius: 8px;
